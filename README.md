@@ -28,7 +28,7 @@ python3 text_based_adventure_game.py
 
 (on Windows use `python` instead of `python3`)
 
-`main.py` opens a menu with the calculator, the to-do list and the guessing game.
+`main.py` opens one menu with all 6 programs. Each program file can also still be run by itself.
 
 ## What each program does
 
